@@ -1,0 +1,20 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Companion</title>
+    <style>
+      /* First-paint bootstrap ONLY. The full design system is injected at runtime
+         from @page-companion/ui (getStyleSheet) in panel.tsx, so the extension and
+         the in-page overlay share ONE stylesheet source and can never drift.
+         Keep this minimal: just enough to avoid a white flash before JS runs. */
+      html, body { margin: 0; height: 100%; background: #050912; color: #e8f0fc; }
+      #root { height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
