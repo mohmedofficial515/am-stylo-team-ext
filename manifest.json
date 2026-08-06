@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "AM Stylo — Next.js Designer",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "مُصمِّم Next.js في المتصفح — حدّد أي عنصر، عدّله بصريًا، واكتب التغيير للمصدر فورًا مع تراجع بنقرة.",
   "permissions": [
     "sidePanel",
@@ -40,6 +40,18 @@
         "content.js"
       ],
       "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "http://*.localhost/*"
+      ],
+      "js": [
+        "embed.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
     }
   ],
   "web_accessible_resources": [
